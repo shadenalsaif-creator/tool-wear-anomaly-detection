@@ -1,4 +1,4 @@
-# Tool-Wear Anomaly Detection for CNC Machining
+# WearWatch — Predictive Maintenance for CNC Machines.
 
 **Live demo:** https://shadenalsaif-creator.github.io/tool-wear-anomaly-detection/
 
